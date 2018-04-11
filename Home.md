@@ -1,6 +1,4 @@
-Welcome to the Naming Wizard wiki! This wiki is intended for mod authors, to better facilitate Naming Wizard integration across mods.
-
-Check the sidebar for guides on how to use Naming Wizard with your mod.
+Welcome to the Naming Wizard wiki! This wiki is intended for mod authors who wish to provide Naming Wizard integration with their mods.
 
 Coming Soon:
 * ModApi documentation (already written, but needs to be updated to recent changes).
